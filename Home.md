@@ -1,6 +1,6 @@
 Welcome to the projeto_de_software wiki!
 
-Olá professora, sou o Pedro e no momento o grupo sou só eu
+## # Olá professora, sou o Pedro e no momento o grupo sou só eu
 
 Meu nome completo é Pedro Henrique Carvalho,
 
