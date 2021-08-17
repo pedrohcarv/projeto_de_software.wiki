@@ -1,8 +1,6 @@
 ## Olá professora, bem vinda a minha página do projeto!
 
-Eu sou o Pedro e no momento o grupo sou só eu,
-
-
+### Eu sou o Pedro e no momento o grupo sou só eu
 
 Meu nome completo é Pedro Henrique Carvalho,
 
